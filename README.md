@@ -1,4 +1,4 @@
-# Hi 👋, I'm Priyanshu Kumar
+# Hi 👋, I'm PriyanshuSharma
 
 ## 🚀 BTech CSE Student | MERN Stack Developer
 
